@@ -1,1 +1,1 @@
-[Back to Home](https://github.com/OpenBookPublishers/Extract-citations/wiki)
+[Back to the top](https://github.com/OpenBookPublishers/Extract-citations/wiki)
