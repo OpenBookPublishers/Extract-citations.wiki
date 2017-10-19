@@ -1,6 +1,8 @@
-[Extract-citations-from-book.xsl](https://github.com/OpenBookPublishers/Extract-citations/blob/master/Extract-citations-from-book.xsl) allows to automatically extract bibliographic data from a book content. This information is then encoded in a separate XML file and can be deposited to the CrossRef database as part of the Cited-by service (https://www.crossref.org/services/cited-by/).
+[Extract-citations-from-book.xsl](https://github.com/OpenBookPublishers/Extract-citations/blob/master/Extract-citations-from-book.xsl) allows to automatically extract bibliographic citations from content encoded in XML TEI. This data is then recorded in a separate XML file and can be deposited to the CrossRef database as part of the Cited-by service (https://www.crossref.org/services/cited-by/).
 
-The XSL transformation, which takes 'entire-book.xml' as its input file, can be run after the XML conversion has been completed and the result has been validated. It individuates and extracts every element that has been tagged as a bibliographic entry (`<bibl>`), except when it is a child of the `<figure>` element. When the reference contains a DOI it is encoded as follows:
+The program individuates and extracts every element that has been tagged as a bibliographic entry (`<bibl>`), except when it is a child of the `<figure>` element.
+
+When the reference contains a DOI it is encoded as follows:
 
     <citation key="ref1">
         <doi>10.1017/upo9781844652594</doi>
@@ -13,5 +15,7 @@ On the other hand, when `<bibl>` does not contain a DOI it is converted into a <
     </citation>
 
 The element `<unstructured_citation>` has been chosen over `<structured_citation>` because the task of inferring structured information from text formatting is excessively error-prone.
+
+This XSL transformation can be run in conjunction with the conversion tools hosted at https://github.com/OpenBookPublishers/XML-last, after the conversion has been completed and the result has been validated.
 
 See https://support.crossref.org/hc/en-us/articles/215578403 for more on adding references to a CrossRef's metadata record.
