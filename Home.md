@@ -14,7 +14,7 @@ On the other hand, when `<bibl>` does not contain a DOI it is converted into a <
         <unstructured_citation>Bentham, Jeremy, ‘An Introduction to the Principles of Morals and Legislation’, in Utilitarianism and Other Essays, ed. by Alan Ryan (London: Penguin Books, 2004).</unstructured_citation>
     </citation>
 
-The element `<unstructured_citation>` has been chosen over `<structured_citation>` because the task of inferring structured information from text formatting is excessively error-prone. Note that this program also removes any formatting from the bibliographical citation, as recommended by CrossRef.
+The element `<unstructured_citation>` has been chosen over `<structured_citation>` because the task of inferring structured information from text formatting is excessively error-prone. As recommended by CrossRef, all formatting is removed from the unstructured citation and any URL that is not a DOI is ignored.
 
 This XSL transformation can be run in conjunction with the conversion tools hosted at https://github.com/OpenBookPublishers/XML-last, after the conversion has been completed and the result has been validated.
 
